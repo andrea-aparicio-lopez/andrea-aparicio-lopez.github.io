@@ -39,14 +39,21 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 section { margin-top: 56px; }
 
 .button { 
-  display: inline-block; 
+  display: inline-flex; 
+  align-items: center;
+  gap: 0.4rem;
   padding: 10px 14px; 
   border: 1px solid var(--border); border-radius: 10px; 
   font-weight: 700; 
   text-decoration: none;
+  text-align: center;
 }
 .button:hover {
   background-color: var(--tag);
+}
+.button svg {
+  width: 1em;
+  height: 1em;
 }
 nav a, article, .button {
   transition: all 0.15s ease-in-out;
@@ -160,7 +167,6 @@ header:has(.menu-button[aria-expanded="true"]) { border-bottom-color: transparen
 .tags li { padding: 4px 12px; background: var(--tag); border-radius: 20px; font-size: .9rem; }
 
 /* SKILLS */
-/* .intro { margin: -8px 0 16px 14px; } */
 .box { margin-top: 12px; padding: 16px; border: 1px solid var(--border); border-radius: var(--radius); }
 .box h3 { margin-bottom: 12px; font-weight: 400; font-size: 1rem; }
 .icon-list img { display: block; height: 48px; max-width: 140px; }
@@ -168,9 +174,19 @@ header:has(.menu-button[aria-expanded="true"]) { border-bottom-color: transparen
 [data-theme="light"] .mono img { filter: invert(1); }
 
 /* EDUCATION */
-.education { display: grid; gap: 16px; }
-.education div { padding: 20px 16px; background: var(--card-2); border-radius: 12px; }
-.education p { margin-top: 12px; }
+.education { 
+  display: grid; 
+  gap: 16px; 
+}
+.education div { 
+  padding: 20px 16px; 
+  background: var(--card-2); 
+  box-shadow: var(--shadow);
+  border-radius: 12px; 
+}
+.education p { 
+  margin-top: 12px; 
+}
 
 /* FOOTER */
 footer { 
